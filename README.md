@@ -1,7 +1,7 @@
 # 🌤️ Weather Forecast
 
 <p align="center">
-  <img src="assets/weather-preview.png" alt="Weather Forecast Preview" width="700">
+  <img src="src/assets/weather-preview.png" alt="Weather Forecast Preview" width="700">
 </p>
 
 A web application for checking current weather conditions in cities around the world, using the **OpenWeather API**.
