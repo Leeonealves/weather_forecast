@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="src/styles/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <title>Weather Forecast</title>
+</head>
+<body>
+    <div id="container">
+
+        <form id="search">
+
+            <i class="fa-solid fa-location-dot"></i>
+            <input type="search" id="city_name" placeholder="Digite o nome da cidade">
+
+            <button type="submit" id="search_btn">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+
+        </form>
+
+        <div id="weather_data">
+            <h1 id="title">Rolante, PT</h1>
+
+            <div id="infos">
+                <div id="temp">
+                    <img id="temp_image" src="https://openweathermap.org/img/wn/04d.png" alt="weather icon">
+
+                    <div id="temp_value">
+                        <p id="temp_description">
+                            32 <sup>°C</sup>
+                        </p>
+                        <p id="temp_details">
+                            Ensolarado
+                        </p>
+                    </div>
+
+                </div>
+
+                <div id="other_infos">
+
+                    <div class="info">
+                        <i id="temp_max_icon" class="fa-solid fa-temperature-three-quarters"></i>
+
+                        <div>
+                            <h2>Temp. max</h2>
+
+                            <p id="temp_max_value">32 <sup>°C</sup></p>
+                        </div>
+                    </div>
+
+                    <div class="info">
+                        <i id="temp_min_icon" class="fa-solid fa-temperature-three-quarters"></i>
+
+                        <div>
+                            <h2>Temp. min</h2>
+
+                            <p id="temp_min_value">20 <sup>°C</sup></p>
+                        </div>
+                    </div>
+
+                    <div class="info">
+                        <i id="humidity_icon" class="fa-solid fa-tint"></i>
+
+                        <div>
+                            <h2>Humidade</h2>
+
+                            <p id="humidity_value">50% </p>
+                        </div>
+                    </div>
+
+                    <div class="info">
+                        <i id="wind_icon" class="fa-solid fa-wind"></i>
+
+                        <div>
+                            <h2>Vento</h2>
+
+                            <p id="wind_value">10 km/h</p>
+                        </div>
+                    </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <div id="alert">
+            
+        </div>
+        
+    </div>
+    <script src="src/javascript/script.js"></script>
+</body>
+</html>
